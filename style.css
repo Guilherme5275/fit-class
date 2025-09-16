@@ -1,0 +1,103 @@
+:root {
+    --preto: #000;
+    --amarelo: #ffcc00;
+    --branco: #fff;
+  }
+  
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--preto);
+    color: var(--branco);
+  }
+  
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--amarelo);
+    color: var(--preto);
+    padding: 1rem;
+  }
+  
+  .header h1 {
+    margin: 0;
+  }
+  
+  .dropdown {
+    padding: 0.5rem;
+    border-radius: 5px;
+  }
+  
+  .carousel {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+  }
+  
+  .slides {
+    display: flex;
+    width: 300%;
+    animation: slide 12s infinite;
+  }
+  
+  .slides img {
+    width: 100%;
+    height: auto;
+  }
+  
+  @keyframes slide {
+    0% { transform: translateX(0); }
+    33% { transform: translateX(-100%); }
+    66% { transform: translateX(-200%); }
+    100% { transform: translateX(0); }
+  }
+  
+  .botoes {
+    text-align: center;
+    margin: 2rem 0;
+  }
+  
+  .btn {
+    background: var(--amarelo);
+    border: none;
+    padding: 1rem;
+    margin: 0.5rem;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  .group-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .planos {
+    padding: 2rem;
+    text-align: center;
+  }
+  
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1rem;
+  }
+  
+  .card {
+    background: #111;
+    padding: 1rem;
+    border-radius: 10px;
+  }
+  
+  .card.destaque {
+    border: 2px solid var(--amarelo);
+  }
+  
+  .footer {
+    text-align: center;
+    padding: 1rem;
+    background: #111;
+  }
+  

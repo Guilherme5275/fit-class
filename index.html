@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FIT CLASS - Academia</title>
+  <style>
+    :root {
+      --preto: #000;
+      --amarelo: #ffcc00;
+      --branco: #fff;
+    }
+    
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--preto);
+      color: var(--branco);
+    }
+    
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--amarelo);
+      color: var(--preto);
+      padding: 1rem;
+    }
+    
+    .header h1 {
+      margin: 0;
+    }
+    
+    .dropdown {
+      padding: 0.5rem;
+      border-radius: 5px;
+    }
+    
+    /* Carrossel */
+    .carousel {
+      width: 100%;
+      overflow: hidden;
+      position: relative;
+    }
+    
+    .slides {
+      display: flex;
+      width: 300%;
+      animation: slide 12s infinite;
+    }
+    
+    .slides img {
+      width: 100%;
+      max-height: 300px;  /* limite de altura */
+      object-fit: cover;  /* corta o excesso mantendo proporção */
+      border-radius: 10px; /* opcional */
+    }
+    
+    @keyframes slide {
+      0% { transform: translateX(0); }
+      33% { transform: translateX(-100%); }
+      66% { transform: translateX(-200%); }
+      100% { transform: translateX(0); }
+    }
+    
+    /* Responsividade: altura menor no celular */
+    @media (max-width: 600px) {
+      .slides img {
+        max-height: 200px;
+      }
+    }
+    
+    .botoes {
+      text-align: center;
+      margin: 2rem 0;
+    }
+    
+    .btn {
+      background: var(--amarelo);
+      border: none;
+      padding: 1rem;
+      margin: 0.5rem;
+      border-radius: 10px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    
+    .group-buttons {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    
+    .planos {
+      padding: 2rem;
+      text-align: center;
+    }
+    
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1rem;
+    }
+    
+    .card {
+      background: #111;
+      padding: 1rem;
+      border-radius: 10px;
+    }
+    
+    .card.destaque {
+      border: 2px solid var(--amarelo);
+    }
+    
+    .footer {
+      text-align: center;
+      padding: 1rem;
+      background: #111;
+    }
+  </style>
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header class="header">
+    <h1>FIT CLASS</h1>
+    <nav>
+      <select class="dropdown">
+        <option>Menu</option>
+        <option>Sobre</option>
+        <option>Planos</option>
+        <option>Contato</option>
+      </select>
+    </nav>
+  </header>
+
+  <!-- Carrossel -->
+  <section class="carousel">
+    <div class="slides">
+      <img src="https://cdn.prod.website-files.com/64dd05b33f019f79a7ec8f43/6706e3a769408c6badc0589f_tipos-de-peso-de-academia.webp" alt="Academia">
+      <img src="https://blog.meupersonalvirtual.com.br/wp-content/uploads/2019/12/313233-quais-treinos-de-academia-sao-recomendados-para-voce-1200x675.jpg" alt="Treinamento">
+      <img src="https://www.gazetaderiopreto.com.br/wp-content/uploads/2023/05/THE-ONE.jpg" alt="Equipamentos">
+    </div>
+  </section>
+
+  <!-- Botões e grupo -->
+  <section class="botoes">
+    <button class="btn">Matricule-se</button>
+    <div class="group-buttons">
+      <button class="btn">Treinos</button>
+      <button class="btn">Nutrição</button>
+      <button class="btn">Contato</button>
+    </div>
+  </section>
+
+  <!-- Grid de Planos -->
+  <section class="planos">
+    <h2>Planos</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Básico</h3>
+        <p>R$ 99/mês</p>
+        <button class="btn">Assinar</button>
+      </div>
+      <div class="card destaque">
+        <h3>Intermediário</h3>
+        <p>R$ 149/mês</p>
+        <button class="btn">Assinar</button>
+      </div>
+      <div class="card">
+        <h3>Premium</h3>
+        <p>R$ 199/mês</p>
+        <button class="btn">Assinar</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="footer">
+    <p>© 2025 FIT CLASS - Todos os direitos reservados</p>
+  </footer>
+</body>
+</html>
